@@ -1,5 +1,5 @@
 #EXTM3U
-# Updated : 2026-12-23 22:31 UTC
+# Updated : 2026-12-24 04:45 UTC
 # Total   : 73 kenh
 # CHUOICHIENTV        : 12 kenh
 # COLATV              : 26 kenh
@@ -62,7 +62,7 @@ https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130129_9aae3cbc.png" group-title="CHUOICHIENTV",[01h00] Ceramica Cleopatra vs Al Ahly
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv//
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8
+https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130126_76efc2e9.png" group-title="CHUOICHIENTV",[01h00] Petrojet vs Future FC
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv//
